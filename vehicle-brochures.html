@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111210" />
+    <meta name="description" content="Browse vehicle brochures held in the AUTO CEMERLANG project library." />
+    <title>Vehicle brochures — AUTO CEMERLANG</title>
+    <link rel="icon" href="assets/AUTO_CEMERLANG_Logo_Transparent.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="brochures.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header brochure-header">
+      <a class="brand" href="index.html#top" aria-label="AUTO CEMERLANG home">
+        <img src="assets/AUTO_CEMERLANG_Logo_Transparent.png" alt="AUTO CEMERLANG" />
+      </a>
+      <a class="header-action" href="index.html#vehicles">Back to vehicles <span aria-hidden="true">↗</span></a>
+    </header>
+    <main id="main" class="brochure-page">
+      <section class="brochure-intro">
+        <p class="section-heading__kicker">AUTO CEMERLANG · Vehicle library</p>
+        <h1 id="brochure-title">Vehicle brochures</h1>
+        <p>Browse brochure files held in this project. Select a PDF to open it from the local project folder.</p>
+        <p class="brochure-notice">Brochures are reference material. They do not confirm dealer authorization, current vehicle availability, specifications or pricing.</p>
+      </section>
+      <section class="brochure-content" aria-labelledby="brochure-title">
+        <div class="brochure-tools">
+          <label class="search-field" for="brochure-search">
+            <span class="sr-only">Search brochures</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="brochure-search" type="search" placeholder="Search models" autocomplete="off" />
+          </label>
+          <a class="brochure-reset" href="vehicle-brochures.html">Show all brands</a>
+        </div>
+        <div id="brochure-groups" class="brochure-groups" aria-live="polite"></div>
+        <p id="brochure-empty" class="empty-search" hidden>No brochures match this search.</p>
+      </section>
+      <p class="brochure-back"><a href="index.html#vehicles">← Return to vehicle guides</a></p>
+    </main>
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html#top">AUTO CEMERLANG</a>
+      <p>OSO Cermelang Sdn Bhd · Malaysia</p>
+      <p class="site-footer__note">Confirm current details and availability before making a decision.</p>
+      <a class="back-to-top" href="#main">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111210" />
+    <meta
+      name="description"
+      content="Explore new and pre-owned vehicle information from AUTO CEMERLANG. Check current availability and pricing before you decide."
+    />
+    <title>AUTO CEMERLANG — Find your next car</title>
+    <link rel="icon" href="assets/AUTO_CEMERLANG_Logo_Transparent.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="AUTO CEMERLANG home">
+        <img src="assets/AUTO_CEMERLANG_Logo_Transparent.png" alt="AUTO CEMERLANG" />
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#vehicles">Vehicles</a>
+        <a href="#journeys">How we can help</a>
+        <a href="#about">About</a>
+        <a href="#enquiry">Enquire</a>
+      </nav>
+      <a class="header-action" href="#vehicles">Explore vehicles <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero__image" src="assets/showroom-hero.jpg" alt="A black vehicle in a modern glass showroom" />
+        <div class="hero__shade"></div>
+        <div class="hero__content">
+          <p class="hero__eyebrow">OSO Cermelang Sdn Bhd · Malaysia</p>
+          <h1 id="hero-title">Explore new and pre-owned cars.</h1>
+          <p class="hero__copy">Browse vehicle information and prepare an enquiry. Availability, specifications and prices are confirmed individually.</p>
+          <div class="hero__actions">
+            <a class="button button--light" href="#vehicles">Browse vehicle guides <span aria-hidden="true">→</span></a>
+            <a class="text-link text-link--light" href="#enquiry">Prepare an enquiry <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <p class="hero__caption">Concept image · illustrative vehicle, not a live listing</p>
+      </section>
+
+      <section class="journey-strip" id="journeys" aria-label="Enquiry types">
+        <a class="journey" href="#vehicles" data-interest="New vehicle">
+          <span class="journey__number">01</span>
+          <span class="journey__title">New vehicles</span>
+          <span class="journey__copy">Explore manufacturer information.</span>
+        </a>
+        <a class="journey" href="#vehicles" data-interest="Pre-owned vehicle">
+          <span class="journey__number">02</span>
+          <span class="journey__title">Pre-owned</span>
+          <span class="journey__copy">Ask us to check current availability.</span>
+        </a>
+        <a class="journey" href="#enquiry" data-interest="Trade-in">
+          <span class="journey__number">03</span>
+          <span class="journey__title">Trade-in</span>
+          <span class="journey__copy">Prepare details for an assessment.</span>
+        </a>
+        <a class="journey" href="#enquiry" data-interest="Financing information">
+          <span class="journey__number">04</span>
+          <span class="journey__title">Financing</span>
+          <span class="journey__copy">Request information; terms depend on the provider.</span>
+        </a>
+      </section>
+
+      <section class="catalogue section-wrap" id="vehicles" aria-labelledby="vehicles-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-heading__kicker">Start with the right journey</p>
+            <h2 id="vehicles-title">Find your way to the right vehicle.</h2>
+          </div>
+          <p class="section-heading__aside">Open a standalone brochure page for each brand. These references are not a live stock list.</p>
+        </div>
+
+        <div class="catalogue-controls">
+          <div class="journey-tabs" role="group" aria-label="Choose vehicle type">
+            <button class="journey-tab is-active" type="button" data-view="new" aria-pressed="true">New vehicle guides</button>
+            <button class="journey-tab" type="button" data-view="used" aria-pressed="false">Pre-owned enquiries</button>
+          </div>
+          <label class="search-field" for="brand-search">
+            <span class="sr-only">Filter brands</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="brand-search" type="search" placeholder="Find a brand" autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="brand-grid" id="new-view" aria-live="polite">
+          <article class="brand-tile" data-brand="jetour">
+            <p class="brand-tile__meta">Manufacturer information</p>
+            <h3>Jetour</h3>
+            <p>Browse the Jetour brochure files held in this project.</p>
+            <a href="vehicle-brochures.html?brand=jetour">Browse Jetour brochures <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="brand-tile" data-brand="toyota">
+            <p class="brand-tile__meta">Brochures and price-list directory</p>
+            <h3>Toyota</h3>
+            <p>Browse Toyota model brochures held in this project.</p>
+            <a href="vehicle-brochures.html?brand=toyota">Browse Toyota brochures <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="brand-tile" data-brand="lexus">
+            <p class="brand-tile__meta">Brochures and price-list directory</p>
+            <h3>Lexus</h3>
+            <p>Browse Lexus model brochures held in this project.</p>
+            <a href="vehicle-brochures.html?brand=lexus">Browse Lexus brochures <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="brand-tile" data-brand="omoda jaecoo">
+            <p class="brand-tile__meta">Manufacturer information</p>
+            <h3>OMODA <span class="brand-tile__amp">/</span> JAECOO</h3>
+            <p>Browse OMODA and JAECOO model brochures held in this project.</p>
+            <a href="vehicle-brochures.html?brand=omoda-jaecoo">Browse OMODA / JAECOO brochures <span aria-hidden="true">→</span></a>
+          </article>
+          <p class="empty-search" id="empty-search" hidden>No matching brand. Try another search.</p>
+        </div>
+
+        <div class="used-panel" id="used-view" hidden>
+          <div class="used-panel__copy">
+            <p class="section-heading__kicker">Pre-owned vehicles</p>
+            <h3>Ask about current availability.</h3>
+            <p>There are no verified live listings connected to this first website version. Use the enquiry builder below to prepare a message; it will not be sent or stored by this page.</p>
+            <a class="button button--dark" href="#enquiry">Prepare an enquiry <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="reference-photo">
+            <img src="assets/lexus-rx-reference.jpg" alt="Lexus RX reference photograph" loading="lazy" />
+            <figcaption>Model reference only · not a live vehicle listing</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="about-band" id="about" aria-labelledby="about-title">
+        <img class="about-band__logo" src="assets/AUTO_CEMERLANG_Logo_Transparent.png" alt="AUTO CEMERLANG logo" loading="lazy" />
+        <div class="about-band__content">
+          <p class="section-heading__kicker">AUTO CEMERLANG</p>
+          <h2 id="about-title">One place to explore both sides of the car search.</h2>
+          <p>OSO Cermelang Sdn Bhd is building a vehicle experience for new and pre-owned enquiries. This first version keeps the information trail clear: manufacturer details are linked to their official sources, while live stock and customer contact channels are added only when verified.</p>
+        </div>
+        <a class="about-band__link" href="#enquiry">Build an enquiry <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="enquiry section-wrap" id="enquiry" aria-labelledby="enquiry-title">
+        <div class="enquiry__intro">
+          <p class="section-heading__kicker">Make the next step clear</p>
+          <h2 id="enquiry-title">Prepare an enquiry.</h2>
+          <p>Choose what you’re interested in and this page will prepare a message for you to copy. Nothing is sent or saved. The company’s contact channel still needs to be connected.</p>
+        </div>
+        <form class="enquiry-form" id="enquiry-form">
+          <label for="interest">I’m interested in</label>
+          <select id="interest" name="interest">
+            <option>New vehicle</option>
+            <option>Pre-owned vehicle</option>
+            <option>Trade-in</option>
+            <option>Financing information</option>
+          </select>
+          <label for="brand-select">Brand (optional)</label>
+          <select id="brand-select" name="brand">
+            <option value="">Choose a brand</option>
+            <option>Jetour</option>
+            <option>Toyota</option>
+            <option>Lexus</option>
+            <option>OMODA / JAECOO</option>
+            <option>Not sure yet</option>
+          </select>
+          <label for="enquiry-note">What would you like to ask?</label>
+          <textarea id="enquiry-note" name="note" rows="3" placeholder="For example: I’d like to check availability and current pricing."></textarea>
+          <button class="button button--gold" type="submit">Prepare message <span aria-hidden="true">→</span></button>
+          <div class="message-draft" id="message-draft" hidden>
+            <p class="message-draft__label">Your message draft</p>
+            <textarea id="draft-text" rows="4" readonly aria-label="Prepared enquiry message"></textarea>
+            <button class="copy-button" id="copy-draft" type="button">Copy message</button>
+            <p class="message-draft__status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top">AUTO CEMERLANG</a>
+      <p>OSO Cermelang Sdn Bhd · Malaysia</p>
+      <p class="site-footer__note">Vehicle details, availability, pricing and financing terms should be confirmed before making a decision.</p>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
