@@ -1,3 +1,5 @@
+const BROCHURE_BASE_URL = 'https://pub-4defa58255af4ac99fe47760073c7af4.r2.dev';
+
 const brochureFiles = [
   { brand: 'Jetour', slug: 'jetour', model: 'T1', path: 'Car Brochure/Jetour/T1 Brochure_Booklet_NEW_FA_E.pdf' },
   { brand: 'Toyota', slug: 'toyota', model: 'Alphard / Vellfire', path: 'Car Brochure/Toyota/Alphard Vellfire Brochure.pdf' },
@@ -34,7 +36,7 @@ const brochureFiles = [
   { brand: 'Lexus', slug: 'lexus', model: 'RX F Sport', path: 'Car Brochure/Lexus/RX F Sport Brochure.pdf' },
   { brand: 'Lexus', slug: 'lexus', model: 'RX Luxury', path: 'Car Brochure/Lexus/RX Luxury Brochure.pdf' },
   { brand: 'Omoda / Jaecoo', slug: 'omoda-jaecoo', model: 'Jaecoo J5', path: 'Car Brochure/Omoda & Jaecoo/Jaecoo/J5 Brochure.pdf' },
-  { brand: 'Omoda / Jaecoo', slug: 'omoda-jaecoo', model: 'Jaecoo J5 (2026 brochure)', path: 'Car Brochure/Omoda & Jaecoo/Jaecoo/2026_JAECOO_J5_Brochure_FAOL_MAR03.pdf' },
+  { brand: 'Omoda / Jaecoo', slug: 'omoda-jaecoo', model: 'Jaecoo J5 (2026 brochure)', path: 'Car Brochure/Omoda & Jaecoo/Jaecoo/2026_JAECOO_J5_Brochure_FAOL_MAR03.pdf', available: false },
   { brand: 'Omoda / Jaecoo', slug: 'omoda-jaecoo', model: 'Jaecoo J5 EV', path: 'Car Brochure/Omoda & Jaecoo/Jaecoo/J5 EV Brochure.pdf' },
   { brand: 'Omoda / Jaecoo', slug: 'omoda-jaecoo', model: 'Jaecoo J7', path: 'Car Brochure/Omoda & Jaecoo/Jaecoo/J7 Brochure.pdf' },
   { brand: 'Omoda / Jaecoo', slug: 'omoda-jaecoo', model: 'Jaecoo J7 PHEV', path: 'Car Brochure/Omoda & Jaecoo/Jaecoo/J7 PHEV Brochure.pdf' },
@@ -82,17 +84,22 @@ function renderBrochures() {
     const list = document.createElement('div');
     list.className = 'brochure-list';
     files.forEach((file) => {
-      const link = document.createElement('a');
-      const encodedPath = file.path.split('/').map(encodeURIComponent).join('/');
-      link.href = `../${encodedPath}`;
-      link.target = '_blank';
-      link.rel = 'noopener';
+      const link = document.createElement(file.available === false ? 'div' : 'a');
       link.className = 'brochure-item';
+      if (file.available === false) {
+        link.classList.add('brochure-item--unavailable');
+        link.setAttribute('aria-disabled', 'true');
+      } else {
+        const filename = file.path.split('/').pop();
+        link.href = `${BROCHURE_BASE_URL}/${encodeURIComponent(filename)}`;
+        link.target = '_blank';
+        link.rel = 'noopener';
+      }
       const title = document.createElement('span');
       title.textContent = file.model;
       const action = document.createElement('span');
       action.className = 'brochure-item__action';
-      action.textContent = 'Open PDF ↗';
+      action.textContent = file.available === false ? 'PDF pending upload' : 'Open PDF ↗';
       link.append(title, action);
       list.append(link);
     });
